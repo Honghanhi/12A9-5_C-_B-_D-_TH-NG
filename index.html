@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quy Nhơn - Bình Định | Thiên Đường Biển Xanh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Wave Effect -->
+    <canvas id="waveCanvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🌊</span>
+                <span class="logo-text">Quy Nhơn</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Trang Chủ</a></li>
+                <li><a href="#about" class="nav-link">Giới Thiệu</a></li>
+                <li><a href="#services" class="nav-link">Dịch Vụ</a></li>
+                <li><a href="#care" class="nav-link">Chăm Sóc</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Chào Mừng Đến</span>
+                <span class="title-main">Quy Nhơn - Bình Định</span>
+            </h1>
+            <p class="hero-subtitle">Thiên đường biển xanh - Nơi gió biển hòa quyện văn hóa Chăm</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('about')">Khám Phá Ngay</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('services')">Đặt Tour</button>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Cuộn xuống</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Giới Thiệu Quy Nhơn</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <!-- Overview Card -->
+                <div class="about-card card-overview">
+                    <div class="card-icon">🏖️</div>
+                    <h3>Tổng Quan</h3>
+                    <p>Quy Nhơn là thành phố biển thuộc tỉnh Bình Định, miền Trung Việt Nam. Với bờ biển dài hơn 42km, Quy Nhơn sở hữu những bãi biển đẹp nhất miền Trung, nước trong xanh và cát trắng mịn màng. Đây là điểm đến lý tưởng cho những ai yêu thích sự bình yên, hoang sơ và muốn khám phá vẻ đẹp tự nhiên kỳ thú.</p>
+                </div>
+
+                <!-- Location Card -->
+                <div class="about-card card-location">
+                    <div class="card-icon">📍</div>
+                    <h3>Vị Trí Địa Lý</h3>
+                    <p>Nằm ở vùng duyên hải Nam Trung Bộ, cách Hà Nội 1.065km và TP.HCM 680km. Quy Nhơn có vị trí chiến lược, là cửa ngõ giao thương giữa Tây Nguyên và các tỉnh miền Trung. Khí hậu nhiệt đới gió mùa với 2 mùa rõ rệt, thời tiết mát mẻ quanh năm.</p>
+                </div>
+
+                <!-- Culture Card -->
+                <div class="about-card card-culture">
+                    <div class="card-icon">🎭</div>
+                    <h3>Văn Hóa & Con Người</h3>
+                    <p>Bình Định là vùng đất của võ thuật và văn hóa Chăm rực rỡ. Con người Quy Nhơn thân thiện, hiếu khách, mang trong mình tinh thần võ hiệp. Nơi đây còn là quê hương của Hoàng đế Quang Trung - vị anh hùng dân tộc vĩ đại, và Hàn Mặc Tử - thi sĩ lãng mạn.</p>
+                </div>
+            </div>
+
+            <!-- 3D Heritage Model -->
+            <div class="heritage-section">
+                <h3 class="heritage-title">Di Tích Lịch Sử 3D</h3>
+                <div class="heritage-container">
+                    <div class="model-3d" id="chamTower">
+                        <div class="tower-base"></div>
+                        <div class="tower-body">
+                            <div class="tower-face tower-front"></div>
+                            <div class="tower-face tower-back"></div>
+                            <div class="tower-face tower-left"></div>
+                            <div class="tower-face tower-right"></div>
+                        </div>
+                        <div class="tower-top"></div>
+                    </div>
+                    <div class="model-info">
+                        <h4>Tháp Đôi - Di Sản Văn Hóa Chăm</h4>
+                        <p>Kéo để xoay mô hình 3D</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Travel Information -->
+            <div class="travel-info">
+                <h3 class="info-title">Thông Tin Du Lịch</h3>
+                
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>🏝️ Địa Điểm Nổi Bật</h4>
+                        <ul>
+                            <li>Kỳ Co - Eo Gió: Thiên đường biển đảo hoang sơ</li>
+                            <li>Ghềnh Ráng - Tiên Sa: Nơi Hàn Mặc Tử ngắm hoàng hôn</li>
+                            <li>Bãi Xép: Bãi biển đẹp nhất Quy Nhơn</li>
+                            <li>Tháp Đôi: Kiệt tác kiến trúc Chăm thế kỷ 12</li>
+                            <li>Hòn Khô: Hòn đảo với rạn san hô tuyệt đẹp</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>📅 Thời Gian Đi</h4>
+                        <ul>
+                            <li><strong>Tháng 3-8:</strong> Mùa khô, nắng đẹp, biển lặng</li>
+                            <li><strong>Tháng 6-7:</strong> Thời tiết đẹp nhất trong năm</li>
+                            <li><strong>Tránh tháng 9-12:</strong> Mùa mưa bão</li>
+                            <li><strong>Lễ hội:</strong> Tết Nguyên Đán, Tháp Bà (tháng 3)</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>🍜 Ẩm Thực</h4>
+                        <ul>
+                            <li>Bánh xèo tôm nhảy: Đặc sản nổi tiếng</li>
+                            <li>Bánh ít lá gai: Món quà quê truyền thống</li>
+                            <li>Mực một nắng: Hải sản tươi ngon</li>
+                            <li>Bún chả cá: Hương vị đậm đà</li>
+                            <li>Nem chợ Huyện: Món ăn vặt độc đáo</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>🎁 Đặc Sản</h4>
+                        <ul>
+                            <li>Tôm khô: Đặc sản làm quà tuyệt vời</li>
+                            <li>Mực khô: Chế biến nhiều món ngon</li>
+                            <li>Cá mối một nắng: Hương vị biển cả</li>
+                            <li>Bánh tráng nước dừa: Món quà nhẹ</li>
+                            <li>Gỏi cá mai: Đặc sản vùng biển</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- History Timeline -->
+                <div class="history-section">
+                    <h4>📜 Lịch Sử Hình Thành</h4>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h5>Thế kỷ 11-15</h5>
+                                <p>Vùng đất thuộc Vương quốc Chăm Pa phồn vinh, để lại nhiều di tích kiến trúc</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h5>1773</h5>
+                                <p>Quang Trung khởi nghĩa Tây Sơn tại Bình Định, đánh đuổi quân Thanh</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h5>1889</h5>
+                                <p>Thành lập thành phố Quy Nhơn, trở thành trung tâm kinh tế vùng</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h5>Hiện tại</h5>
+                                <p>Phát triển thành thành phố biển hiện đại, điểm đến du lịch hấp dẫn</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dịch Vụ Du Lịch</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-tour="1">
+                    <div class="service-image">
+                        <div class="image-placeholder">🏝️</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Tour Kỳ Co - Eo Gió</h3>
+                        <p class="service-duration">📅 1 ngày</p>
+                        <p class="service-description">Khám phá thiên đường biển đảo với nước biển xanh ngọc bích, những vách đá kỳ vĩ và không gian thiên nhiên hoang sơ</p>
+                        <div class="service-price">1.200.000 VNĐ/người</div>
+                        <button class="btn btn-book" onclick="openBookingModal('Tour Kỳ Co - Eo Gió', 1200000)">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-tour="2">
+                    <div class="service-image">
+                        <div class="image-placeholder">🌅</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Tour Ghềnh Ráng - Bãi Xép</h3>
+                        <p class="service-duration">📅 1 ngày</p>
+                        <p class="service-description">Ngắm hoàng hôn tuyệt đẹp tại Ghềnh Ráng, thư giãn tại bãi biển Xép hoang sơ và check-in những góc siêu đẹp</p>
+                        <div class="service-price">900.000 VNĐ/người</div>
+                        <button class="btn btn-book" onclick="openBookingModal('Tour Ghềnh Ráng - Bãi Xép', 900000)">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-tour="3">
+                    <div class="service-image">
+                        <div class="image-placeholder">🏛️</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Tour Di Tích Lịch Sử</h3>
+                        <p class="service-duration">📅 1 ngày</p>
+                        <p class="service-description">Tham quan Tháp Đôi, Tháp Bánh Ít, di tích lịch sử Tây Sơn và tìm hiểu về văn hóa Chăm Pa cổ đại</p>
+                        <div class="service-price">800.000 VNĐ/người</div>
+                        <button class="btn btn-book" onclick="openBookingModal('Tour Di Tích Lịch Sử', 800000)">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-tour="4">
+                    <div class="service-image">
+                        <div class="image-placeholder">🍜</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Tour Ẩm Thực</h3>
+                        <p class="service-duration">📅 1 ngày</p>
+                        <p class="service-description">Khám phá ẩm thực Quy Nhơn với bánh xèo tôm nhảy, bún chả cá, nem chợ Huyện và các món hải sản tươi ngon</p>
+                        <div class="service-price">700.000 VNĐ/người</div>
+                        <button class="btn btn-book" onclick="openBookingModal('Tour Ẩm Thực', 700000)">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-tour="5">
+                    <div class="service-image">
+                        <div class="image-placeholder">🏊</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Tour Trải Nghiệm Biển</h3>
+                        <p class="service-duration">📅 2 ngày 1 đêm</p>
+                        <p class="service-description">Lặn ngắm san hô, câu cá, chèo kayak và cắm trại qua đêm tại các hòn đảo đẹp nhất Quy Nhơn</p>
+                        <div class="service-price">2.500.000 VNĐ/người</div>
+                        <button class="btn btn-book" onclick="openBookingModal('Tour Trải Nghiệm Biển', 2500000)">Đặt Tour</button>
+                    </div>
+                </div>
+
+                <div class="service-card" data-tour="6">
+                    <div class="service-image">
+                        <div class="image-placeholder">🎭</div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Tour Văn Hóa 3 Ngày</h3>
+                        <p class="service-duration">📅 3 ngày 2 đêm</p>
+                        <p class="service-description">Trải nghiệm trọn vẹn văn hóa, ẩm thực, biển đảo và lịch sử Bình Định với hành trình đa dạng và phong phú</p>
+                        <div class="service-price">4.200.000 VNĐ/người</div>
+                        <button class="btn btn-book" onclick="openBookingModal('Tour Văn Hóa 3 Ngày', 4200000)">Đặt Tour</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Care Section -->
+    <section id="care" class="care-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Chăm Sóc Khách Hàng</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="care-grid">
+                <div class="care-card">
+                    <div class="care-icon">📞</div>
+                    <h3>Hotline 24/7</h3>
+                    <p>1900-xxxx</p>
+                    <p class="care-description">Hỗ trợ khách hàng mọi lúc mọi nơi</p>
+                </div>
+
+                <div class="care-card">
+                    <div class="care-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>support@quynhon.vn</p>
+                    <p class="care-description">Giải đáp mọi thắc mắc trong 24h</p>
+                </div>
+
+                <div class="care-card">
+                    <div class="care-icon">💬</div>
+                    <h3>Live Chat</h3>
+                    <p>Chat ngay</p>
+                    <p class="care-description">Tư vấn trực tuyến nhanh chóng</p>
+                </div>
+
+                <div class="care-card">
+                    <div class="care-icon">🎁</div>
+                    <h3>Ưu Đãi</h3>
+                    <p>Giảm 10-20%</p>
+                    <p class="care-description">Khuyến mãi đặc biệt mỗi tháng</p>
+                </div>
+            </div>
+
+            <div class="guarantee-section">
+                <h3>Cam Kết Của Chúng Tôi</h3>
+                <div class="guarantee-grid">
+                    <div class="guarantee-item">
+                        <span class="guarantee-icon">✓</span>
+                        <p>Giá cả minh bạch, không phát sinh</p>
+                    </div>
+                    <div class="guarantee-item">
+                        <span class="guarantee-icon">✓</span>
+                        <p>Hướng dẫn viên chuyên nghiệp</p>
+                    </div>
+                    <div class="guarantee-item">
+                        <span class="guarantee-icon">✓</span>
+                        <p>Đảm bảo an toàn tuyệt đối</p>
+                    </div>
+                    <div class="guarantee-item">
+                        <span class="guarantee-icon">✓</span>
+                        <p>Hoàn tiền 100% nếu hủy trước 3 ngày</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeBookingModal()">&times;</span>
+            <h2>Đặt Tour Du Lịch</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Tên Tour:</label>
+                    <input type="text" id="tourName" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Họ và Tên:</label>
+                    <input type="text" id="customerName" placeholder="Nhập họ tên" required>
+                </div>
+                <div class="form-group">
+                    <label>Số Điện Thoại:</label>
+                    <input type="tel" id="customerPhone" placeholder="Nhập số điện thoại" required>
+                </div>
+                <div class="form-group">
+                    <label>Số Người:</label>
+                    <input type="number" id="numPeople" min="1" value="1" onchange="calculateTotal()">
+                </div>
+                <div class="form-group">
+                    <label>Ngày Khởi Hành:</label>
+                    <input type="date" id="departureDate" required>
+                </div>
+                <div class="form-group">
+                    <label>Ghi Chú:</label>
+                    <textarea id="notes" placeholder="Yêu cầu đặc biệt (nếu có)"></textarea>
+                </div>
+                <div class="total-price">
+                    <span>Tổng Tiền:</span>
+                    <span id="totalPrice">0 VNĐ</span>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Xác Nhận Đặt Tour</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Về Quy Nhơn Tourism</h4>
+                    <p>Chúng tôi mang đến những trải nghiệm du lịch tuyệt vời nhất tại Quy Nhơn - Bình Định</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên Hệ</h4>
+                    <p>📍 Địa chỉ: Quy Nhơn, Bình Định</p>
+                    <p>📞 Hotline: 1900-xxxx</p>
+                    <p>✉️ Email: info@quynhon.vn</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Theo Dõi</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Quy Nhơn Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
