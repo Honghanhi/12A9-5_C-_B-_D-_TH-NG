@@ -1009,3 +1009,72 @@ section {
         padding: 30px 20px;
     }
 }
+/* Customer Care Section */
+.care-section {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* Team Section */
+.team-section {
+    background: rgba(255, 251, 222, 0.6);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.team-card {
+    background: var(--color-white);
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.team-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--color-accent), var(--color-dark));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: var(--transition);
+}
+
+.team-card:hover::before {
+    transform: scaleX(1);
+}
+
+.team-card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 20px 60px rgba(18, 153, 144, 0.3);
+}
+
+.team-avatar {
+    font-size: 80px;
+    margin-bottom: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.team-card h3 {
+    font-size: 22px;
+    color: var(--color-dark);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.team-role {
+    color: var(--color-accent);
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* Customer Care Section */
